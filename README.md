@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Archived — Consolidated into [`Jackxiaozhiren/veristack`](https://github.com/Jackxiaozhiren/veristack)**
+> DataSentry has been merged into **Veristack** as the Stage 1 (`Detect & Safe Repair`) core engine, unified with evidence-grounded analysis and conformal certification. Please visit the new repository for active updates, MCP setup, and `uvx veristack demo`.
+
 <!-- mcp-name: io.github.Jackxiaozhiren/datasentry -->
 
 <p align="center">
